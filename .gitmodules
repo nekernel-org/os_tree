@@ -1,0 +1,9 @@
+[submodule "nebld"]
+	path = nebld
+	url = https://github.com/nekernel-org/nebld.git
+[submodule "neant"]
+	path = neant
+	url = https://github.com/nekernel-org/neant.git
+[submodule "nekrnl"]
+	path = nekrnl
+	url = https://github.com/nekernel-org/nekrnl.git
