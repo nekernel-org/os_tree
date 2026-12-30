@@ -7,3 +7,6 @@
 [submodule "nekrnl"]
 	path = nekrnl
 	url = https://github.com/nekernel-org/nekrnl.git
+[submodule "ncc"]
+	path = ncc
+	url = https://github.com/nekernel-org/ncc.git
