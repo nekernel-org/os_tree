@@ -8,7 +8,11 @@
 CC=clang++
 
 .PHONY: cc_ver
-cc_ver:
+cc_ver: all
 	$(CC) --version
+
+.PHONY: all
+all:
+	cd EXTERNAL_HEADERS/RSL && make all
 
 # EOF

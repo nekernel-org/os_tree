@@ -19,7 +19,7 @@ execute_process(COMMAND git submodule update --init)
 message("NeAnt: Running submodule script... [ OK ]")
 
 message("NeAnt: Running RSL build script...")
-execute_process(COMMAND cd EXTERNAL_HEADERS/RSL && make -f treebuild.mk all)
+execute_process(COMMAND make -f treebuild.mk)
 message("NeAnt: Running RSL build script... [ OK ]")
 
 # EOF
