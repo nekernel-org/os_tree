@@ -6,9 +6,9 @@ configuration:
 cache:
   - build -> appveyor.yml
 
-build:
-- cmd: >-
-  git submodule update --init --recursive && cmake -B build
+before_build:
+  - cmd: >-
+    git submodule update --init --recursive && cmake -B build
 
 # Nothing much is needed aside from testing the build.
 # EOF
