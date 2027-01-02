@@ -8,6 +8,11 @@ cache:
   - build -> appveyor.yml
 
 before_build:
-  - cmd: >-
+- cmd: >-
     git submodule update --init --recursive
+
+build:
+- cmd: >-
+    cmake -B build
+
     
