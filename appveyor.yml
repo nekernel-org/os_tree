@@ -12,10 +12,3 @@ before_build:
     git submodule update --init --recursive
     cmake -B build
     mkdir build
-
-build:
-  project: build
-  publish_wap: false
-  verbosity: minimal
-  
-    
