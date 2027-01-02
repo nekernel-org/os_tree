@@ -1,6 +1,6 @@
 image:
   - Ubuntu
-  
+
 configuration:
   - Release
 
@@ -10,4 +10,4 @@ cache:
 before_build:
   - cmd: >-
     git submodule update --init --recursive
-    cmake -B build
+    
