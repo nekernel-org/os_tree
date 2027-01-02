@@ -10,9 +10,11 @@ cache:
 before_build:
 - cmd: >-
     git submodule update --init --recursive
-
-build:
-- cmd: >-
     cmake -B build
 
+build:
+  project: build
+  publish_wap: false
+  verbosity: minimal
+  
     
