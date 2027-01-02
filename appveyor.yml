@@ -1,0 +1,14 @@
+image:
+  - Ubuntu
+configuration:
+  - Release
+
+cache:
+  - build -> appveyor.yml
+
+build:
+- cmd: >-
+  git submodule update --init --recursive && cmake -B build
+
+# Nothing much is needed aside from testing the build.
+# EOF
