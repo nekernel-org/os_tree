@@ -11,6 +11,7 @@ before_build:
 - cmd: >-
     git submodule update --init --recursive
     cmake -B build
+    mkdir build
 
 build:
   project: build
