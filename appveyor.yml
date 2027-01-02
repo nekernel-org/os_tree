@@ -1,5 +1,6 @@
 image:
   - Ubuntu
+  
 configuration:
   - Release
 
@@ -8,7 +9,5 @@ cache:
 
 before_build:
   - cmd: >-
-    git submodule update --init --recursive && cmake -B build
-
-# Nothing much is needed aside from testing the build.
-# EOF
+    git submodule update --init --recursive
+    cmake -B build
